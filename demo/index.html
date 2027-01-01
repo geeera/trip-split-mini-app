@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trip split</title>
+  <meta name="description" content="A Telegram Mini App that splits the costs of a trip and shows who pays whom." />
+  <link rel="icon" href="data:," />
+</head>
+<body>
+  <div class="intro">
+    <p class="tag">Pet project. The people and their trip are made up.</p>
+    <h1>Who owes whom after the trip</h1>
+    <p>A Telegram Mini App for shared costs. Add an expense on one phone and watch the other one.</p>
+    <svg viewBox="0 0 560 250" aria-hidden="true">
+      <circle cx="404" cy="74" r="44" fill="#fff" />
+      <path d="M0 250 128 84l46 52 84-112 150 226z" fill="#6a2cff" /><path d="M258 24 408 250H262l-30-84 34-40z" fill="#4a16c4" /><path d="M258 24 208 91l28 14 20-18 18 24 26-22z" fill="#fff" />
+      <path d="M250 250 410 116l150 134z" fill="#22104a" />
+      <path d="M344 250l72-88 72 88z" fill="#ff5b3a" /><path d="M416 162l72 88h-44z" fill="#c93313" /><path d="M396 250l20-52 20 52z" fill="#22104a" />
+    </svg>
+  </div>
+  <div class="phones">
+    <figure><figcaption>Ira's phone</figcaption><div class="phone" id="ira"></div></figure>
+    <figure><figcaption>Max's phone</figcaption><div class="phone" id="max"></div></figure>
+  </div>
+  <script type="module" src="./main.ts"></script>
+</body>
+</html>
